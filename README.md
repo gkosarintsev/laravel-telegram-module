@@ -5,7 +5,7 @@
 Вы можете установить пакет через composer:
 
 ```bash
-composer require gkosarintsev/laravel-laravel-telegram-module-module
+composer require gkosarintsev/laravel-telegram-module
 ```
 
 ## Настройка вашего бота Telegram
