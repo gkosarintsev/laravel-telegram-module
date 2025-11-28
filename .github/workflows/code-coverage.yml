@@ -6,7 +6,7 @@ on:
 
 jobs:
   coverage:
-    if: (github.repository == 'gkosarintsev/laravel-laravel-telegram-module-module') && !contains(github.event.head_commit.message, 'skip ci')
+    if: (github.repository == 'gkosarintsev/laravel-telegram-module') && !contains(github.event.head_commit.message, 'skip ci')
 
     runs-on: ubuntu-latest
 
